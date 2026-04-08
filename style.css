@@ -9,7 +9,7 @@ body {
 /* 1. HERO SECTION: Using Background-image */
 .hero-section {
     /* Replace the URL below with your actual hero image path */
-    background-image: url('images/pretoria-skyline.jpg');
+    background-image: url('images/pta-night.jpg');
     background-size: cover;
     background-position: center;
     height: 300px;
